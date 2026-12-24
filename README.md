@@ -25,7 +25,7 @@ Static front end on GitHub Pages, Supabase back end (Postgres, RLS, Edge Functio
 
 The internal platform of a film production company: screenplay editor with PDF export, project boards, a shared calendar, chat with video calls, a whiteboard, and the festival module where the Merge selection committee and juries scored the films. Next.js, TypeScript, Supabase.
 
-### [Stecco the Stickman](https://tommyzaffa.github.io/stecco-the-stickman/) · [`stecco-the-stickman`](https://github.com/tommyzaffa/stecco-the-stickman)
+### [Stecco the Stickman](https://stecco.tommyzaffa.com) · private repo
 
 A first-person game where everything is drawn in pencil. Three.js and TypeScript, with every texture, sound and piece of music generated in code. Plays on desktop and on phones.
 
