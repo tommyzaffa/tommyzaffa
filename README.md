@@ -29,7 +29,7 @@ The internal platform of a film production company: screenplay editor with PDF e
 
 A first-person game where everything is drawn in pencil. Three.js and TypeScript, with every texture, sound and piece of music generated in code. Plays on desktop and on phones.
 
-### [Echo Maze](https://echomaze.quest) · [`echo_maze`](https://github.com/tommyzaffa/echo_maze)
+### [Echo Maze](https://echomaze.tommyzaffa.com) · [`echo_maze`](https://github.com/tommyzaffa/echo_maze)
 
 A single-player metroidvania that runs in the browser. No download, no launcher.
 
