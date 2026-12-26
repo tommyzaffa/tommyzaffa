@@ -52,6 +52,6 @@ GitHub Pages · Vercel
 
 ## Away from the keyboard
 
-Two AI short films selected at festivals in 2026: *The Art of Letting Go* (ISFVF at the Beijing Film Academy, OMNI Ningbo) and *You Know What They Say...* (TICFF Trikala, OMNI Ningbo). An AI music video, *In the Depths of the Sea*, got an Honourable Mention at RAIF 2026. I also release music, solo and with a couple of bands.
+Two AI short films selected at festivals in 2026: *The Art of Letting Go* (ISFVF at the Beijing Film Academy, OMNI Ningbo) and *You Know What They Say...* (TICFF Trikala, OMNI Ningbo). An AI music video, *In the Depths of the Sea*, got an Honourable Mention at RAIF 2026. My two games also have a short film each, animated in code: [*always Tuesday*](https://youtu.be/-YK9i5YS16A) and [*Until It Comes Out Right*](https://youtu.be/nVbjIvJM5xo). I also release music, solo and with a couple of bands.
 
 [tommyzaffa.com](https://www.tommyzaffa.com) · [LinkedIn](https://www.linkedin.com/in/thomas-zaffalon-a79716410) · thomas@tommyzaffa.com
