@@ -41,7 +41,7 @@ A prototype for trying out a day in Lugano on an illustrated map before actually
 
 Hand-coded, no templates, no page builders.
 
-[Laltralingua](https://www.laltralingua.ch) (with Digitam) · [Cinemerge](https://cinemerge.mergefestival.ch) · [Sara Aliscioni](https://www.saraaliscioni.com) · [Idros Milano Marittima](https://idrosmilanomarittima.it) · [Pasta Lovers](https://pastalovers.com.au) · [La Brace](https://labrace.ch) · [Ondus Tattoo](https://ondustattoo.ink) · [Samuel Rhawi by Nursel](https://samuelrhawibynursel.com) · [PoPaCi Pictures](https://popaci.com) · [Pronto Pizza da Fabio](https://ristoranteppdafabio.it)
+[Laltralingua](https://www.laltralingua.ch) (with Digitam) · [Martina Agueci](https://martinagueci.com) · [Keyo Tattoo Studio](https://keyotattoostudio.ch) · [Cinemerge](https://cinemerge.mergefestival.ch) · [Sara Aliscioni](https://www.saraaliscioni.com) · [Idros Milano Marittima](https://idrosmilanomarittima.it) · [Pasta Lovers](https://pastalovers.com.au) · [La Brace](https://labrace.ch) · [Ondus Tattoo](https://ondustattoo.ink) · [Samuel Rhawi by Nursel](https://samuelrhawibynursel.com) · [PoPaCi Pictures](https://popaci.com) · [Pronto Pizza da Fabio](https://ristoranteppdafabio.it)
 
 ## Stack
 
