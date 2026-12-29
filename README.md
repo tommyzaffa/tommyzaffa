@@ -2,7 +2,7 @@
 
 I build websites and web apps, make short films and play in a couple of bands. Based in Lugano.
 
-Right now I'm CTO at [PoPaCi](https://popaci.com), a film production company, and at the [Merge Film Festival](https://mergefestival.ch), the first Swiss festival for films made with AI. I study Informatics at USI and I'm spending this semester at Sapienza in Rome.
+Right now I'm CTO at the [Merge Film Festival](https://mergefestival.ch), the first Swiss festival for films made with AI. I study Informatics at USI and I'm spending this semester at Sapienza in Rome.
 
 ## Things I've built
 
@@ -23,7 +23,7 @@ Static front end on GitHub Pages, Supabase back end (Postgres, RLS, Edge Functio
 
 ### [PoPaCi Studio](https://studio.popaci.com) · private repo
 
-The internal platform of a film production company: screenplay editor with PDF export, project boards, a shared calendar, chat with video calls, a whiteboard, and the festival module where the Merge selection committee and juries scored the films. Next.js, TypeScript, Supabase.
+The internal platform of PoPaCi, a film production company, and of the Merge Film Festival: screenplay editor with PDF export, project boards, a shared calendar, chat with video calls, a whiteboard, and the festival module where the Merge selection committee and juries scored the films. Next.js, TypeScript, Supabase.
 
 ### [Stecco the Stickman](https://stecco.tommyzaffa.com) · private repo
 
